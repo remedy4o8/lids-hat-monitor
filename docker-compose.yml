@@ -1,0 +1,9 @@
+services:
+  lids-monitor:
+    build: .
+    container_name: lids-monitor
+    restart: unless-stopped
+    environment:
+      - DISCORD_WEBHOOK=
+      - TARGET_SIZE=7 1/2
+      - CHECK_INTERVAL=300
